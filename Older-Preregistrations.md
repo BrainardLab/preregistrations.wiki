@@ -36,6 +36,9 @@ Experiment 2 Addendum
 
 #### Longitudinal Montaging Software Evaluation
 
+This work was published in:
+* Chen, M., Cooper, R. F., Han, Gee, J., Brainard, D. H., Morgan J. W. I. (2019). Automatic longitudinal montaging of adaptive optics retinal images using constellation matching. Biomedical Optics Express, 10, 6476-6496,  [https://www.osapublishing.org/boe/abstract.cfm?uri=boe-10-12-6476](https://www.osapublishing.org/boe/abstract.cfm?uri=boe-10-12-6476).
+
 Automatic longitudinal montaging of adaptive optics retinal images using constellation matching
 * Date registered: 05/14/2019
 * Status: Data analysis in progress
