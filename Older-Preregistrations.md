@@ -11,7 +11,7 @@ As of September 2021, this page is a work in progress as we bring over informati
 
 Apparent size of stimuli above and below the area of complete spatial summation
 * Date registered: 07/28/2017
-* Status: Data collection complete
+* Status: Data collection complete. As of 2021, these data are not published and we have no current plans to publish.
 * Link: [https://osf.io/5k2j7/](https://osf.io/5k2j7/)
 
 ### Single Cone Intrinsic Response
