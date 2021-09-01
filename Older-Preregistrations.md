@@ -14,7 +14,10 @@ Apparent size of stimuli above and below the area of complete spatial summation
 * Status: Data collection complete
 * Link: [https://osf.io/5k2j7/](https://osf.io/5k2j7/)
 
-#### Single Cone Intrinsic response
+#### Single Cone Intrinsic Response
+
+This work was published in:
+* Cooper, R. F., Brainard, D. H., Morgan, J. I. W. (2020). Optoretinography of individual human cone photoreceptors. Optics Express, 28, 39326-39339, [https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-28-26-39326&id=444748](https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-28-26-39326&id=444748).
 
 Experiment 1
 * Date registered: 11/22/2017
