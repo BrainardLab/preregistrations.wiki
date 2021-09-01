@@ -26,6 +26,7 @@ Experiment 2
 * Status: Data collection complete
 * Link: [https://osf.io/ekv3q/](https://osf.io/ekv3q/)
 
+Experiment 2 Addendum
 * Addendum registered: 09/13/2019
 * Status: Data collection complete
 * Link: [https://osf.io/eryw4/](https://osf.io/eryw4/)
