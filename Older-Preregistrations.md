@@ -33,6 +33,11 @@ Experiment 2 Addendum
 
 #### Longitudinal Montaging Software Evaluation
 
+Automatic longitudinal montaging of adaptive optics retinal images using constellation matching
+* Date registered: 05/14/2019
+* Status: Data analysis in progress
+* Link: [https://osf.io/hmt5j/](https://osf.io/hmt5j/)
+
 ### Color Studies
 
 #### SLC Project
