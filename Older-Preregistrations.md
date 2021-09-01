@@ -16,6 +16,20 @@ Apparent size of stimuli above and below the area of complete spatial summation
 
 #### Single Cone Intrinsic response
 
+Experiment 1
+* Date registered: 11/22/2017
+* Status: Data collection abandoned, but provided pilot data for Experiment 2 below.
+* Link: [https://osf.io/fqmtr/](https://osf.io/fqmtr/)
+
+Experiment 2
+* Date registered: 05/20/2019
+* Status: Data collection complete
+* Link: [https://osf.io/ekv3q/](https://osf.io/ekv3q/)
+
+* Addendum registered: 09/13/2019
+* Status: Data collection complete
+* Link: [https://osf.io/eryw4/](https://osf.io/eryw4/)
+
 #### Longitudinal Montaging Software Evaluation
 
 ### Color Studies
