@@ -9,7 +9,7 @@ As of September 2021, this page is a work in progress as we bring over informati
 
 #### Psychophysics
 
-* Apparent size of stimuli above and below the area of complete spatial summation
+Apparent size of stimuli above and below the area of complete spatial summation
 * Date registered: 07/28/2017
 * Status: Data collection complete
 * Link: [https://osf.io/5k2j7/](https://osf.io/5k2j7/)
