@@ -9,7 +9,7 @@ As of September 2021, this page is a work in progress as we bring over informati
 
 ### Psychophysics
 
-Apparent size of stimuli above and below the area of complete spatial summation
+Apparent size of stimuli above and below the area of complete spatial summation.
 * Date registered: 07/28/2017
 * Status: Data collection complete. As of 2021, these data are not published and we have no current plans to publish.
 * Link: [https://osf.io/5k2j7/](https://osf.io/5k2j7/)
@@ -49,6 +49,57 @@ Automatic longitudinal montaging of adaptive optics retinal images using constel
 ### SLC Project
 
 This project compares measurements of simultaneous lightness contrast across a variety of contextual conditions.  The key manipuluation is that measurements obtained using real illuminated surfaces as stimuli are compared to measurements obtained using rendered computer graphics stimuli displayed on monitors. The broad goal is to understand the degree to which the graphics stimuli evoke the same performance as the real stimuli, and when there are deviations to understand what the critical differences between the graphics and real stimuli are.
+
+#### Exp 2
+* Date registered: 04/07/2015
+* Status: Data collection complete
+* Link: This preregistration was posted on a lab wiki, and is no longer readily available.  The original link was: https://skate.psych.upenn.edu/BrainardLab/doku.php?id=private:labstuff:labprojects:slcpapervscrt:experiment_2:slcexp2preregistration
+
+#### Exp 3
+* Date registered: 04/04/2016
+* Status: Data collection complete
+* Link: [https://osf.io/fx2np/](https://osf.io/fx2np/)
+
+#### Exp 3, Addendum 1
+* Date registered: 04/07/2016
+* Link: [https://osf.io/pgwfa](https://osf.io/pgwfa)
+
+#### Exp 3, Addendum 2
+* Date registered: 04/29/2016
+* Link: [https://osf.io/sv836](https://osf.io/sv836)
+
+#### Exp 3, Addendum 3
+* Date registered: 06/06/2016
+* Link: [https://osf.io/mv6kr](https://osf.io/mv6kr)
+
+#### Exp 3a 
+* Date registered: 06/10/2016
+* Status: Data collection complete
+* Link: [https://osf.io/sg38h/](https://osf.io/sg38h/)
+
+#### Exp 3a, Addendum
+* Date registered: 06/13/2016
+* Link: [https://osf.io/d9w6h](https://osf.io/d9w6h)
+
+#### Exp 3a, Run 2
+* Date registered: 08/17/2016
+* Status: Data collection complete
+* Link: [https://osf.io/zud7a](https://osf.io/zud7a)
+
+#### Exp 3a, Run 3
+Date registered: 09/23/2016
+Status: Data collection complete
+Link: [https://osf.io/7tn3k/](https://osf.io/7tn3k/) 
+
+#### Exp 4
+* Date registered: 11/07/2016
+* Status: Data collection complete
+* Link: [https://osf.io/8bbk8/](https://osf.io/8bbk8/)
+
+#### Exp 4A
+Date registered: 12/04/2016
+Status: Data collection complete
+Link: [https://osf.io./skk6b](https://osf.io./skk6b)
 
 ### Illumination Discrimination
 
