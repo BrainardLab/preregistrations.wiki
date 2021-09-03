@@ -156,7 +156,30 @@ This project studies how human subjects use object color and object material pro
 * Status: Data collection complete
 * Link: [https://osf.io/263ua/](https://osf.io/263ua/)
 
-### Virtual World Psychophysics 
+### Virtual World Psychophysics
+
+#### Exp 1 - Initial Pilot 
+* Date registered: 11/28/2017
+* Status: Data collection abandoned
+* Link: [https://osf.io/9cqub/](https://osf.io/9cqub/)
+
+#### Exp 2 - Effect of Background
+* Date registered: 01/05/2019
+* Status: Data collection complete
+* Link: [https://osf.io/24xae/](https://osf.io/24xae/)
+#### Exp2 - Addendum 1
+* Date registered: 01/19/2019
+* Link: https://osf.io/q7cnf/
+
+#### Exp 3 - Effect of Background Variation Magnitude
+Date registered: 05/28/2019
+Status: Data collection complete
+Link: [https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render)
+
+#### Exp 4 - Effect of position
+Date registered: 08/01/2019
+Status: Data collection in progress
+Link: [https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render)
 
 ### Cortical response to modulations in different color directions (with the Aguirre Lab)
 
