@@ -97,9 +97,9 @@ Link: [https://osf.io/7tn3k/](https://osf.io/7tn3k/)
 * Link: [https://osf.io/8bbk8/](https://osf.io/8bbk8/)
 
 #### Exp 4A
-Date registered: 12/04/2016
-Status: Data collection complete
-Link: [https://osf.io./skk6b](https://osf.io./skk6b)
+* Date registered: 12/04/2016
+* Status: Data collection complete
+* Link: [https://osf.io./skk6b](https://osf.io./skk6b)
 
 ### Illumination Discrimination
 
@@ -158,6 +158,9 @@ This project studies how human subjects use object color and object material pro
 
 ### Virtual World Psychophysics
 
+This line of work, but not Experiment 4, is described in this manuscript:
+* Singh, V., Burge, J., Brainard, D. H. Equivalent noise characterization of human lightness constancy. bioRxiv2021.06.04.447171, [https://doi.org/10.1101/2021.06.04.447171](https://doi.org/10.1101/2021.06.04.447171).
+
 #### Exp 1 - Initial Pilot 
 * Date registered: 11/28/2017
 * Status: Data collection abandoned
@@ -167,19 +170,20 @@ This project studies how human subjects use object color and object material pro
 * Date registered: 01/05/2019
 * Status: Data collection complete
 * Link: [https://osf.io/24xae/](https://osf.io/24xae/)
+
 #### Exp2 - Addendum 1
 * Date registered: 01/19/2019
 * Link: https://osf.io/q7cnf/
 
 #### Exp 3 - Effect of Background Variation Magnitude
-Date registered: 05/28/2019
-Status: Data collection complete
-Link: [https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render)
+* Date registered: 05/28/2019
+* Status: Data collection complete
+* Link: [https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/a7dqj/?action=download%26mode=render)
 
 #### Exp 4 - Effect of position
-Date registered: 08/01/2019
-Status: Data collection in progress
-Link: [https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render)
+* Date registered: 08/01/2019
+* Status: ??
+* Link: [https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render)
 
 ### Cortical response to modulations in different color directions (with the Aguirre Lab)
 
