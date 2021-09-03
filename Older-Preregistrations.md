@@ -9,9 +9,9 @@ As of September 2021, this page is a work in progress as we bring over informati
 
 ### Psychophysics
 
-Apparent size of stimuli above and below the area of complete spatial summation.
+Apparent size of stimuli above and below the area of complete spatial summation. As of 2021, these data are not published and we have no current plans to publish.
 * Date registered: 07/28/2017
-* Status: Data collection complete. As of 2021, these data are not published and we have no current plans to publish.
+* Status: Data collection complete. 
 * Link: [https://osf.io/5k2j7/](https://osf.io/5k2j7/)
 
 ### Single Cone Intrinsic Response
@@ -48,12 +48,12 @@ Automatic longitudinal montaging of adaptive optics retinal images using constel
 
 ### SLC Project
 
-This project compares measurements of simultaneous lightness contrast across a variety of contextual conditions.  The key manipuluation is that measurements obtained using real illuminated surfaces as stimuli are compared to measurements obtained using rendered computer graphics stimuli displayed on monitors. The broad goal is to understand the degree to which the graphics stimuli evoke the same performance as the real stimuli, and when there are deviations to understand what the critical differences between the graphics and real stimuli are.
+This project compares measurements of simultaneous lightness contrast across a variety of contextual conditions.  The key manipuluation is that measurements obtained using real illuminated surfaces as stimuli are compared to measurements obtained using rendered computer graphics stimuli displayed on monitors. The broad goal is to understand the degree to which the graphics stimuli evoke the same performance as the real stimuli, and when there are deviations to understand what the critical differences between the graphics and real stimuli are. Although we collected a lot of data over the course of this project, we had trouble replicating key results, indicating to us that some factor not under experimental control is important. As of 2021, we have no plans to return to these data and publish. The series of preregistrations would be a useful read for someone interested in this topic, however.
 
 #### Exp 2
 * Date registered: 04/07/2015
 * Status: Data collection complete
-* Link: This preregistration was posted on a lab wiki, and is no longer readily available.  The original link was: https://skate.psych.upenn.edu/BrainardLab/doku.php?id=private:labstuff:labprojects:slcpapervscrt:experiment_2:slcexp2preregistration
+* Link: This early preregistration was posted on a lab wiki, and is no longer readily available.  The original link was: https://skate.psych.upenn.edu/BrainardLab/doku.php?id=private:labstuff:labprojects:slcpapervscrt:experiment_2:slcexp2preregistration
 
 #### Exp 3
 * Date registered: 04/04/2016
@@ -103,19 +103,35 @@ Link: [https://osf.io./skk6b](https://osf.io./skk6b)
 
 ### Illumination Discrimination
 
-This project studies the ability of human subjects to make discriminations between changes in the illumination of scenes, with the goal of using these and related measurements to understand the nature and properties of the visual system's representation of illumination and object surfaces.  This project is collaborative with Anya Hurlbert's lab.  The work preregistered here is described in:
+This project studies the ability of human subjects to make discriminations between changes in the illumination of scenes, with the goal of using these and related measurements to understand the nature and properties of the visual system's representation of illumination and object surfaces.  This project was collaborative with Anya Hurlbert's lab.  The work preregistered here, generally speaking, was described in:
+* Radonjić, A., Ding, X., Krieger, A., Aston, S., Hurlbert, A. C., Brainard D. H. (2018). Illumination discrimination in the absence of a fixed surface-reflectance layout. Journal of Vision, 18(5):11. doi: 10.1167/18.5.11. http://jov.arvojournals.org/article.aspx?articleid=2682098.
 
-Radonjić, A., Ding, X., Krieger, A., Aston, S., Hurlbert, A. C., Brainard D. H. (2018). Illumination discrimination in the absence of a fixed surface-reflectance layout. Journal of Vision, 18(5):11. doi: 10.1167/18.5.11. http://jov.arvojournals.org/article.aspx?articleid=2682098.
+#### Exp 7 - Shuffling 
+* Date registered: 11/05/2015
+* Status: Data collection complete.
+* Link: [https://osf.io/csuza](https://osf.io/csuza)
+
+#### Exp 7A - Shuffling, corrected 
+* Date registered: 08/09/2017
+* Status: Data collection complete.
+* Link: [https://osf.io/s65ef/](https://osf.io/s65ef/)
+
+#### Exp 8 - Shuffling + Eyetracking 1
+* Date registered: 04/22/2016
+* Status: Data collection complete.
+* Link: [https://osf.io/x7hzu](https://osf.io/x7hzu)
+
+#### Exp 8 - Addendum 1
+* Date registered: 04/29/2016
+* Status: Data collection complete.
+* Link: [https://osf.io/qg9cu/](https://osf.io/qg9cu/)
 
 ### Color-Material
 
-This project studies how human subjects use object color and object material properties to identify and select objects.  The work preregistered in this section is described in the following:
-
-Radonjić, A., Cottaris, N. P.,  Brainard D. H. (2018). Quantifying how humans trade off color and material in object identification. Proceedings of Electronic Imaging 2018, Burlingame, CA.
-
-Brainard, D. H., Cottaris, N. P., Radonjić, A. (2018). The perception of color and material in natural tasks. Royal Society Interface Focus, 8(4), doi: 10.1098/rsfs.2018.0012.
-
-Radonjić, A., Cottaris, N. P.,  Brainard, D. H. (2018). The relative contribution of color and material in object selection. bioRxiv 393470, https://doi.org/10.1101/393470.
+This project studies how human subjects use object color and object material properties to identify and select objects.  The lwork preregistered in this section is described in the following:
+* Radonjić, A., Cottaris, N. P.,  Brainard D. H. (2018). Quantifying how humans trade off color and material in object identification. Proceedings of Electronic Imaging 2018, Burlingame, CA.
+* Brainard, D. H., Cottaris, N. P., Radonjić, A. (2018). The perception of color and material in natural tasks. Royal Society Interface Focus, 8(4), doi: 10.1098/rsfs.2018.0012.
+* Radonjić, A., Cottaris, N. P.,  Brainard, D. H. (2018). The relative contribution of color and material in object selection. bioRxiv 393470, https://doi.org/10.1101/393470.
 
 ### Virtual World Psychophysics 
 
