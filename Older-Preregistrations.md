@@ -130,8 +130,31 @@ This project studies the ability of human subjects to make discriminations betwe
 
 This project studies how human subjects use object color and object material properties to identify and select objects.  The lwork preregistered in this section is described in the following:
 * Radonjić, A., Cottaris, N. P.,  Brainard D. H. (2018). Quantifying how humans trade off color and material in object identification. Proceedings of Electronic Imaging 2018, Burlingame, CA.
-* Brainard, D. H., Cottaris, N. P., Radonjić, A. (2018). The perception of color and material in natural tasks. Royal Society Interface Focus, 8(4), doi: 10.1098/rsfs.2018.0012.
-* Radonjić, A., Cottaris, N. P.,  Brainard, D. H. (2018). The relative contribution of color and material in object selection. bioRxiv 393470, https://doi.org/10.1101/393470.
+* Brainard, D. H., Cottaris, N. P., Radonjić, A. (2018). The perception of color and material in natural tasks. Royal Society Interface Focus, 8(4), [https://doi.org/10.1098/rsfs.2018.0012](https://doi.org/10.1098/rsfs.2018.0012).
+* Radonjić, A., Cottaris, N. P.,  Brainard, D. H. (2018). The relative contribution of color and material in object selection. bioRxiv 393470, [https://doi.org/10.1101/393470](https://doi.org/10.1101/393470).
+
+#### Exp 1
+* Date registered: 09/15/2015
+* Status: Data collection complete.
+* Link: [https://osf.io/jtqs2](https://osf.io/jtqs2)
+
+#### Exp 2
+* Date registered: 07/24/2016
+* Status: Data collection complete.
+* Link: [https://osf.io/tks2c](https://osf.io/tks2c)
+
+#### Exp 2, Addendum 1
+* Date registered: 08/10/2016
+* Link: [https://osf.io/ns8x6](https://osf.io/ns8x6)
+
+#### Exp 2, Addendum 2
+* Date registered: 03/15/2017
+* Link: [https://osf.io/3rzda/](https://osf.io/3rzda/)
+
+#### Exp 3
+* Date registered: 04/08/2018
+* Status: Data collection complete
+* Link: [https://osf.io/263ua/](https://osf.io/263ua/)
 
 ### Virtual World Psychophysics 
 
