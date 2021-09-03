@@ -187,6 +187,19 @@ This line of work, but not Experiment 4, is described in this manuscript:
 
 ### Cortical response to modulations in different color directions (with the Aguirre Lab)
 
+This work is published in:
+* Barnett, M. A., Aguirre, G. K., Brainard, D. H. (2021). A quadratic model captures the human V1 response to variations in chromatic direction and contrast, eLife, 2021;10:e65590, [https://doi.org/10.7554/eLife.65590](https://doi.org/10.7554/eLife.65590).
+
+#### Measuring the cortical sensitivity to combinations of L- and M- photoreceptor directed light modulations
+* Date registered: 10/12/2018
+* Status: Data collection complete
+* Link: [https://osf.io/ja54m/](https://osf.io/ja54m/)
+
+#### Addendum 1:
+* Date registered: 03/09/2019 (just prior to initiation of data collection)
+* Status: Data collection complete
+* Link: [https://osf.io/zw6jp/](https://osf.io/zw6jp/)
+
 ## Melanopsin Studies (with the Aguirre Lab)
 
 ### Control Population Stimulus Nulling Experiment 
