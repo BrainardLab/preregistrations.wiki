@@ -182,7 +182,7 @@ This line of work, but not Experiment 4, is described in this manuscript:
 
 #### Exp 4 - Effect of position
 * Date registered: 08/01/2019
-* Status: ??
+* Status: Data collection complete
 * Link: [https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/ptw9y/?action=download%26mode=render)
 
 ### Cortical response to modulations in different color directions (with the Aguirre Lab)
