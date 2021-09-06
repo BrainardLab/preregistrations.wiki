@@ -342,7 +342,60 @@ This project studies pupil responses to high-contrast melanopsin- and cone-direc
 This project studies evoked brain responses to high-contrast melanopsin- and cone-directed pulses using BOLD fMRI. The work preregistered here is described in:
 * Spitschan, M., Bock, A. S., Ryan, J., Frazzetta, G., Brainard, D. H., Aguirre, G. K. (2017). The human visual cortex response to melanopsin-directed stimulation is accompanied by a distinct perceptual experience. PNAS, 114(46), 1229112296, doi: 10.1073/pnas.1711522114.
 
+#### Max Mel MRI
+* Date registered: 03/24/2016
+* Status: Data collection complete
+* Link: [https://osf.io/swfr8/](https://osf.io/swfr8/)
+
+#### Addendum 1
+* Date registered: 03/24/2016
+* Link: [https://osf.io/3mqjc/](https://osf.io/3mqjc/)
+
+##### Addendum 2
+* Date registered: 03/28/2016
+* Link: [https://osf.io/35dmt/](https://osf.io/35dmt/)
+
+#### MaxMelMR 400% LMS Pulses
+* Date registered: 03/30/2016
+* Status: Data collection complete
+* Link: [https://osf.io/g76wt/](https://osf.io/g76wt/)
+
+#### Addendum 1
+* Date registered: 03/30/2016 
+* Link: [https://osf.io/gx2pa/](https://osf.io/gx2pa/)
+
+#### MaxMelMR SplatterControlCRF
+* Date registered: 04/29/2016
+* Status: Data collection complete
+* Link: [https://osf.io/25j37/](https://osf.io/25j37/)
+
+#### Functional neuroimaging measures of melanopsin contrast — Rod control measurements
+* Date registered: 10/18/2016
+* Status: Data collection complete
+* Link: [https://osf.io/pv3a4/](https://osf.io/pv3a4/)
+
 ### MaxMel/LMS CRF
 
 This project studies evoked brain responses to melanopsin- and cone-directed pulses using BOLD fMRI at various contrast levels. The work preregistered here is described in:
 * Spitschan, M., Bock, A. S., Ryan, J., Frazzetta, G., Brainard, D. H., Aguirre, G. K. (2017). The human visual cortex response to melanopsin-directed stimulation is accompanied by a distinct perceptual experience. PNAS, 114(46), 1229112296, doi: 10.1073/pnas.1711522114.
+
+#### MaxMel CRF
+* Date registered: 05/27/2016
+* Status: Data collection complete
+* Link: [https://osf.io/qbgc2/](https://osf.io/qbgc2/)
+
+#### Addendum 1
+* Date registered: 05/30/2016
+* Link: [https://osf.io/sphg8/](https://osf.io/sphg8/)
+
+#### MaxLMS CRF
+* Date registered: 06/01/2016
+* Status: Data collection complete
+* Link: [https://osf.io/sbnm8/](https://osf.io/sbnm8/)
+
+#### Measuring the spatial extent of melanopsin-driven cortical signals
+* Date registered: 03/01/2019
+* Status: Data collection underway
+* Link: [https://osf.io/3c9ev](https://osf.io/3c9ev)
+
+
