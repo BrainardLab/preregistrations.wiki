@@ -248,14 +248,30 @@ This project will determine if patients with light sensitivity due to migraine h
 * Status: Analysis complete
 * Link: [https://osf.io/kf253/ ](https://osf.io/kf253/)
 
-Addendum, subject number reduction addendum
+#### Addendum, subject number reduction addendum
 * #### Date registered: 06/28/2019
 * Status: Analysis complete
 * Link: [https://osf.io/j3x24/](https://osf.io/j3x24/)
 
 ### Role of melanopsin in regulating visual sensitivity
 
-This project investigates how changes in stimulation of melanopsin affects visual sensitivity.
+This project investigates how changes in stimulation of melanopsin affects visual sensitivity.  The data are reported in.
+* Vincent, J., Haggerty, E. B., Brainard, D. H., Aguirre, G. K. (2021). Melanopic stimulation does not affect psychophysical threshold sensitivity for luminance flicker. bioRxiv 2021.07.08.451597; doi: [https://doi.org/10.1101/2021.07.08.451597](https://doi.org/10.1101/2021.07.08.451597).
+
+#### Psychophysical investigation into the influence of melanopsin stimulation on senstivity to cone stimulation
+* Date registered: 10/05/2018
+* Status: Data collection complete
+* Link: [https://osf.io/jd4qh/](https://osf.io/jd4qh/)
+
+#### Sensitivity to L, M, S-cone-directed flicker on a pulsed melanopsin pedestal
+* Date registered: 02/05/2019
+* Status: Data collection complete
+* Link: [https://osf.io/58gcf/](https://osf.io/58gcf/)
+
+#### Sensitivity to L,M,S-cone-directed flicker admixed on a pulsed melanopsin pedestal
+* Date registered: 05/07/2019
+* Status: Data collection in progress
+* Link: [https://osf.io/k38sy/](https://osf.io/k38sy/)
 
 ### Comparison of monochromatic and silent-substitution evoked pupil responses
 
