@@ -277,14 +277,65 @@ This project investigates how changes in stimulation of melanopsin affects visua
 
 This project compares pupillary responses to monochromatic blue and red pulses and silent-substitution melanopsin- and cone-directed pulses.  This work was presented in poster form but we judged the contrast of the silent substitution stimuli was not high enough for us to be confident about the results. The project was continued under "Comparison of monochromatic and silent-substitution melanopsin and LMS-directed evoked pupil responses" below.
 
+#### Exp 1
+* Date registered: 03/08/2016
+* Status: Data Collection Complete
+* Link: [https://osf.io/92zhb/](https://osf.io/92zhb/)
+
+#### Pupillometry measures of melanopsin contrast
+* Date registered: 08/08/2016
+* Status: Data collection complete
+* Link: [https://osf.io/ev9zg/](https://osf.io/ev9zg/)
+
+### Pupillometry measures of melanopsin contrast - maximum melanopsin and LMS contrast pulses
+
+This project studies pupil responses to high-contrast melanopsin- and cone-directed pulses. We did not pursue these measurements through to publication, but see pupillometry data collected along with fMRI measurements ("Max Mel fMRI" below) as well as "Comparison of monochromatic and silent-substitution melanopsin and LMS-directed evoked pupil responses". 
+
+#### Pupillometry measures of melanopsin contrast - Maximum melanopsin and LMS contrast pulses - Version 0
+* Date registered: 05/09/2016
+* Status: Data collection halted
+* Link: [https://osf.io/jnu2s/](https://osf.io/jnu2s/)
+
+#### Pupillometry measures of melanopsin contrast - Maximum melanopsin and LMS contrast pulses - Version 1
+* Date registered: 05/20/2016
+* Status: Data collection halted
+* Link:[ https://osf.io/xqcsw/]( https://osf.io/xqcsw/)
+
+#### Pupillometry measures of melanopsin contrast - Maximum melanopsin and LMS contrast pulses - Version 2
+* Date registered: 05/30/2016
+* Status: Data collection complete
+* Link: [https://osf.io/sv6qk/](https://osf.io/sv6qk/)
+
 ### Comparison of monochromatic and silent-substitution melanopsin and LMS-directed evoked pupil responses
 
 In this experiment, we are comparing pupil responses evoked by monochromatic blue and red light pulses to those evoked by silent substitution LMS-directed and melanopsin-directed stimuli. The work preregistered here is described in:
 * McAdams, H., Igdalova, A., Spitschan, M., Brainard, D. H., Aguirre, G. K. (2018). Pulses of melanopsin-directed contrast produce highly reliable pupil responses that are insensitive to a change in background radiance. In press, IOVS. (Preprint available at https://doi.org/10.1101/365718.)
 
+#### Exp 1
+* Date registered: 08/08/2016
+* Status: Complete. 30/30 subjects; 27/30 returned for repeat measures
+* Link: [https://osf.io/k6qag/](https://osf.io/k6qag/)
+
+#### Addendum 1
+Date registered: 01/09/2017
+Link: [https://osf.io/dydtb/](https://osf.io/dydtb/)
+
+#### Addendum 2
+* Date registered: 01/09/2017
+* Link: [https://osf.io/hzk8b/](https://osf.io/hzk8b/)
+
+#### Addendum 3
+* Date registered: 01/31/2017
+* Link: [https://osf.io/76u9x/](https://osf.io/76u9x/)
+
 ### MaxMelLMS Pupil (17 second protocol)
 
-This project studies pupil responses to high-contrast melanopsin- and cone-directed pulses using a shortened stimulus protocol. We did not pursue these measurements through to publication.
+This project studies pupil responses to high-contrast melanopsin- and cone-directed pulses using a shortened stimulus protocol. We did not pursue these measurements through to publication.]
+
+#### Exp 1:
+* Date registered: 06/15/2016
+* Status: Data collection complete
+* Link: [https://osf.io/8gbeh/](https://osf.io/8gbeh/)
 
 ### Max Mel MRI
 
