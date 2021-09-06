@@ -239,19 +239,19 @@ This project will determine if patients with light sensitivity due to migraine h
 * Link: [https://osf.io/5ry67/](https://osf.io/5ry67/)
 
 #### Addendum, addition of TBI subject population
-* Date registered: 
-* Status: Data collection complete
-* Link: [https://osf.io/qtjyd/](https://osf.io/qtjyd/)
-
-Addendum, addition of TBI subject population
-* #### Date registered: 
+* Date registered: 10/01/2081
 * Status: Data collection complete
 * Link: [https://osf.io/qtjyd/](https://osf.io/qtjyd/)
 
 #### Addendum, power analysis of ongoing data collection
-* Date registered: 
+* Date registered: 05/14/2019
 * Status: Analysis complete
-* Link: [https://osf.io/kf253/ ](https://osf.io/kf253/ )
+* Link: [https://osf.io/kf253/ ](https://osf.io/kf253/)
+
+Addendum, subject number reduction addendum
+* #### Date registered: 06/28/2019
+* Status: Analysis complete
+* Link: [https://osf.io/j3x24/](https://osf.io/j3x24/)
 
 ### Role of melanopsin in regulating visual sensitivity
 
