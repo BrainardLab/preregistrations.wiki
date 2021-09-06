@@ -207,14 +207,49 @@ This work is published in:
 This project studies the properties of melanopsin-directed spectral modulations, and asks how much cone contrast must be added to a nominally melanopsin-directed stimulus to minimize the visibility of that stimulus.  See:
 * Spitschan M, Datta R, Stern AM, Brainard DH, Aguirre GK (2016) Human visual cortex responses to rapid cone and melanopsin-directed  icker. Journal of Neuroscience 36(5):1471 1482.
 
+#### Control Popuation Stimulus Nulling Experiment Revision 2
+* Date registered: 12/09/2015
+* Status: Data collection complete
+* Link: [https://osf.io/fxasd/](https://osf.io/fxasd/)
+
+#### Control Population Stimulus Nulling Experiment - Subject Age 18 - 24
+* Date registered: 12/14/2015
+* Status: Data collection complete
+* Link: [https://osf.io/ftxwy/](https://osf.io/ftxwy/)
+
 ### Perceptual Ratings of Light Flux, Cone-Directed and Melanopsin-Directed Light Pulses
 
 This project records psychophysical ratings of light-flux, melanopsin and LMS directed stimuli. The goal is to determine if the different stimulus classes elicit different percepts. Data collected iunder this preregistration are described in:
 * Spitschan, M., Bock, A. S., Ryan, J., Frazzetta, G., Brainard, D. H., Aguirre, G. K. (2017). The human visual cortex response to melanopsin-directed stimulation is accompanied by a distinct perceptual experience. PNAS, 114(46), 1229112296, doi: 10.1073/pnas.1711522114.
 
+#### Perceptual ratings of Light Flux, Cone-directed and Melanopsin-directed light pulses
+* Date registered: 1/31/2017
+* Status: Data collection complete
+* Link: [https://osf.io/u8ggn/](https://osf.io/u8ggn/)
+
 ### Quantifying light perception via perceptual and physiologic measures in response to melanopsin and cone stimulation in migraineurs with interictal photophobia and in headache-free control subjects
 
 This project will determine if patients with light sensitivity due to migraine headache have increased sensitivity to cone stimulation, melanopsin stimulation, or both.
+
+#### Exp 1
+* Date registered: 04/17/2018
+* Status: Data collection complete
+* Link: [https://osf.io/5ry67/](https://osf.io/5ry67/)
+
+#### Addendum, addition of TBI subject population
+* Date registered: 
+* Status: Data collection complete
+* Link: [https://osf.io/qtjyd/](https://osf.io/qtjyd/)
+
+Addendum, addition of TBI subject population
+* #### Date registered: 
+* Status: Data collection complete
+* Link: [https://osf.io/qtjyd/](https://osf.io/qtjyd/)
+
+#### Addendum, power analysis of ongoing data collection
+* Date registered: 
+* Status: Analysis complete
+* Link: [https://osf.io/kf253/ ](https://osf.io/kf253/ )
 
 ### Role of melanopsin in regulating visual sensitivity
 
