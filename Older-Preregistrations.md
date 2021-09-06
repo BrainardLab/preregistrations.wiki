@@ -3,8 +3,6 @@
 
 This page contains links to pre-2021 preregistrations hosted elsewhere.
 
-As of September 2021, this page is a work in progress as we bring over information from our former site.
-
 ## Adaptive Optics Studies (with Morgan Lab)
 
 ### Psychophysics
