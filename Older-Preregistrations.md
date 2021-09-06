@@ -229,7 +229,9 @@ This project records psychophysical ratings of light-flux, melanopsin and LMS di
 
 ### Quantifying light perception via perceptual and physiologic measures in response to melanopsin and cone stimulation in migraineurs with interictal photophobia and in headache-free control subjects
 
-This project will determine if patients with light sensitivity due to migraine headache have increased sensitivity to cone stimulation, melanopsin stimulation, or both.
+This project will determine if patients with light sensitivity due to migraine headache have increased sensitivity to cone stimulation, melanopsin stimulation, or both.  The work with migraineurs is reported in the two papers below.  We had difficulty obtaining a sufficient number of TBI subjects to draw conclusions about this population in this study.
+* McAdams, H., Kaiser, E. A., Igdalova, A., Haggerty, E. B.., Cucchiara, B., Brainard, D. H., Aguirre, G. K. (2020). Selective amplification of ipRGC signals accounts for interictal photophobia in migraine, PNAS, [https://doi.org/10.1073/pnas.2007402117](https://doi.org/10.1073/pnas.2007402117).
+* Kaiser, E. A., McAdams, H., Igdalova, A., Haggerty, E. B., Cucchiara, B., Brainard, D. H., Aguirre, G. K. (2020). Enhanced reflexive eye closure is mediated by ipRGC signals and is specific to migraine with visual aura, bioRxiv 2020.12.12.422528, [https://www.biorxiv.org/content/10.1101/2020.12.12.422528v1](https://www.biorxiv.org/content/10.1101/2020.12.12.422528v1).
 
 #### Exp 1
 * Date registered: 04/17/2018
