@@ -154,10 +154,11 @@ This project studies how human subjects use object color and object material pro
 * Status: Data collection complete
 * Link: [https://osf.io/263ua/](https://osf.io/263ua/)
 
-### Virtual World Psychophysics
+### Virtual World Psychophysics (with Burge Lab)
 
 This line of work, but not Experiment 4, is described in this manuscript:
 * Singh, V., Burge, J., Brainard, D. H. Equivalent noise characterization of human lightness constancy. bioRxiv2021.06.04.447171, [https://doi.org/10.1101/2021.06.04.447171](https://doi.org/10.1101/2021.06.04.447171).
+* This line of work is being continued in the lab of Vijay Singh, and there are additional pre-registrations on the OSF site associated with it.
 
 #### Exp 1 - Initial Pilot 
 * Date registered: 11/28/2017
